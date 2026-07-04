@@ -1,8 +1,8 @@
 - 👋 Hi, I’m @brodapeethar
 - 👀 I’m interested in gaining new insight daily
-- 🌱 I’m currently learning data science 
+- 🌱 I’m currently golang for backend purpose 
 - 💞️ I’m looking to collaborate on any project thats going to help get firsthand experience 
-- 📫 How to reach me ...
+- 📫 How to reach me ... x@ broda_peethar, insta: @brodapeethar1, 
 - 😄 Pronouns: ...
 - ⚡ Fun fact:i'm easygoing and a foodie
 
